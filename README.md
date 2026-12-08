@@ -77,6 +77,6 @@ sudo snort -A fast -c /etc/snort/snort.conf -i <your_network_interface>
 
 <div align="center">
 
-**Developed by [Hussein Ammar](https://github.com/husseinammr)** · حسين عمار
+**Developed by [Hussein Ammar](https://github.com/husseinammar-cy)** · حسين عمار
 
 </div>
