@@ -70,3 +70,13 @@ sudo snort -A fast -c /etc/snort/snort.conf -i <your_network_interface>
 ​Advanced Data Ingestion: Automating data flows from lower-level OS logging devices to centralized cloud analytics structures.
 ​Log Normalization Mastery: Converting raw network strings into parsed searchable components for optimized investigative workflows.
 ​Signature Engineering: Developing custom IDS patterns to harden internal perimeters against modern cyber threats.
+
+
+<!-- author-footer -->
+---
+
+<div align="center">
+
+**Developed by [Hussein Ammar](https://github.com/husseinammr)** · حسين عمار
+
+</div>
